@@ -1,0 +1,13 @@
+{
+  "total_records_2026": 24908,
+  "predicted_critical_count": 17526,
+  "predicted_non_critical_count": 7382,
+  "predicted_critical_rate": 0.7036,
+  "avg_critical_probability": 0.6819,
+  "date_range": [
+    "2026-01-01 00:00:00+00:00",
+    "2026-06-10 00:00:00+00:00"
+  ],
+  "model_used": "Logistic Regression",
+  "model_trained_through": "2025-12-31 00:00:00+00:00"
+}
